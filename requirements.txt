@@ -1,0 +1,5 @@
+langchain-google-genai
+streamlit
+langchain-community
+langgraph
+streamlit-chat
