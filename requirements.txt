@@ -3,3 +3,4 @@ streamlit
 langchain-community
 langgraph
 streamlit-chat
+langchain-openai
